@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/sql/">
+    <File Path="../SQL_Moto.sql" />
+  </Folder>
+  <Project Path="../Collection/Collection/Collection.csproj" />
+  <Project Path="../OOP_Zadanie/OOP_Zadanie/OOP_Zadanie.csproj" />
+  <Project Path="../Zadanie__1/Zadanie__1/Zadanie__1.csproj" />
+  <Project Path="../Zadanie__2/Zadanie__2/Zadanie__2.csproj" />
+  <Project Path="../Zadanie__3/Zadanie__3/Zadanie__3.csproj" />
+</Solution>
